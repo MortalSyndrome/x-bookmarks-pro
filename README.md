@@ -4,216 +4,222 @@
 
 # X Bookmarks Pro
 
-**مدیریت‌گر حرفه‌ای بوکمارک‌های X (توییتر) — کاملاً محلی، خصوصی و زیبا**
+**A premium, local-first bookmark manager for X (Twitter)**
 
-<sub>یک افزونه‌ی مرورگر با رابط Material Design 3 برای تبدیل بوکمارک‌های X به یک پایگاه دانش شخصی واقعی</sub>
+<sub>Turn X bookmarks into a real, searchable personal knowledge base — with a Material Design 3 UI.</sub>
 
 <br/>
 
 ![Manifest](https://img.shields.io/badge/Manifest-V3-1a73e8?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-1.3.1-188038?style=for-the-badge)
-![Local](https://img.shields.io/badge/Privacy-100%25_Local-8e24aa?style=for-the-badge)
+![Privacy](https://img.shields.io/badge/Privacy-100%25_Local-8e24aa?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-f9ab00?style=for-the-badge)
 
 <br/>
 
-[نصب](#-نصب-سریع) · [امکانات](#-امکانات) · [نحوه-کار](#-چطور-کار-می‌کند) · [سازگاری](#-سازگاری-با-مرورگرها) · [حریم-خصوصی](#-حریم-خصوصی) · [توسعه](#-توسعه)
+**English** · [فارسی](./README.fa.md)
+
+<br/>
+
+[Install](#-install) · [Features](#-features) · [How it works](#-how-it-works) · [Browser support](#-browser-support) · [Privacy](#-privacy) · [Development](#-development)
 
 </div>
 
 ---
 
-## ✨ چرا X Bookmarks Pro؟
+## Why X Bookmarks Pro?
 
-بوکمارک‌های خود X فقط یک لیست طولانی و تخت با جست‌وجوی ضعیف هستند. **X Bookmarks Pro** همان بوکمارک‌ها را به یک کتابخانه‌ی شخصیِ قابل جست‌وجو، دسته‌بندی‌شده و قابل پشتیبان‌گیری تبدیل می‌کند — بدون سرور، بدون حساب کاربری، بدون ردیابی.
+X's built-in bookmarks are a single flat list with weak search. **X Bookmarks Pro** turns them into a private library you can actually use: searchable, organized, exportable — with no server, no account, and no tracking.
 
-> همه‌چیز روی مرورگر خودتان ذخیره می‌شود. هیچ داده‌ای به جایی ارسال نمی‌شود.
+> Everything is stored locally in your browser. Nothing is sent anywhere.
 
-## 🚀 امکانات
+## Features
 
 <table>
 <tr>
 <td width="50%">
 
-### 📥 ذخیره و همگام‌سازی
-- **ذخیره‌ی خودکار لحظه‌ای**: هر بوکمارکی که روی X می‌زنید همان لحظه ذخیره می‌شود.
-- **همگام‌سازی سریع/کامل** بوکمارک‌های قبلی از صفحه‌ی بوکمارک‌های X.
-- **همگام‌سازی خودکار پس‌زمینه** (اختیاری): هر ۶/۱۲/۲۴ ساعت، بوکمارک‌های جدید (مثلاً از موبایل) را می‌آورد.
-- **تشخیص حذف**: اگر پستی را از بوکمارک‌های X حذف کنید، نسخه‌ی محلی با برچسب «حذف‌شده از X» نگه داشته می‌شود.
+### Capture & sync
+- **Instant capture**: every bookmark you add on X is saved automatically.
+- **Quick / full sync** to import your existing X bookmarks.
+- **Optional background auto-sync** (every 6/12/24 hours) to pull in bookmarks added on other devices (e.g. your phone).
+- **Deletion-aware**: if you remove a bookmark from X, your local copy is kept and marked as "Removed from X".
 
 </td>
 <td width="50%">
 
-### 🗂️ سازماندهی
-- **کالکشن‌ها** (پوشه‌های رنگی) برای دسته‌بندی.
-- **برچسب (Tag)** چندگانه برای هر پست.
-- **یادداشت شخصی** روی هر بوکمارک.
-- **ستاره‌دار کردن** موارد مهم.
-- **آرشیو** و **سطل زباله** (با بازیابی تا ۳۰ روز).
-- **بازگردانی (Undo)** برای کارهای حساس.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🔎 جست‌وجوی قدرتمند
-جست‌وجوی سریع با عملگرهای حرفه‌ای:
-- `from:علی` — بر اساس نویسنده
-- `tag:کار` — بر اساس برچسب
-- `col:مقاله` — بر اساس کالکشن
-- `has:media|video|quote|link|note` — بر اساس محتوا
-- `is:starred` — فقط ستاره‌دارها
-- `before:2025-01-01` / `after:...` — بازه‌ی زمانی
-- `"عبارت دقیق"` و `-حذف` برای حذف واژه
-- پشتیبانی از هشتگ و نرمال‌سازی حروف فارسی/عربی (`ی/ي`، `ک/ك`، اعداد و ...)
-
-</td>
-<td width="50%">
-
-### 🎛️ مدیریت حرفه‌ای
-- **دکمه‌ی ذخیره داخل خود X**: روی هر پست یک دکمه‌ی Material می‌نشیند تا بدون ترک تایم‌لاین، پست را ذخیره/ستاره‌دار کنید یا در کالکشن بگذارید.
-- **عملیات گروهی** با انتخاب چندتایی و بازه‌ای (Shift).
-- **نمای کاشی / لیست / فشرده** + مرتب‌سازی (تاریخ ذخیره، تاریخ پست، لایک، نویسنده).
-- **فیلترهای سریع**: رسانه، ویدیو، لینک، یادداشت‌دار، ستاره‌دار و بازه‌ی زمانی.
+### Organize
+- **Collections** (colored folders).
+- Multiple **tags** per post.
+- **Private notes** on any bookmark.
+- **Star** important items.
+- **Archive** and **Trash** (30-day recovery).
+- **Undo** for destructive actions.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 📊 بینش و کشف دوباره
-- داشبورد **آمار**: تعداد کل، ستاره‌دار، دارای رسانه/یادداشت.
-- نمودار **پست‌ها بر اساس ماه انتشار** (۱۲ ماه اخیر).
-- **پرتکرارترین نویسنده‌ها**، **هشتگ‌ها** و **برچسب‌ها**.
-- دکمه‌ی **«غافلگیرم کن»** برای کشف دوباره‌ی بوکمارک‌های فراموش‌شده.
+### Powerful search
+Fast search with pro operators:
+- `from:alice` — by author
+- `tag:work` — by tag
+- `col:reading` — by collection
+- `has:media|video|quote|link|note` — by content
+- `is:starred` — starred only
+- `before:2025-01-01` / `after:...` — date range
+- `"exact phrase"` and `-exclude`
+- Hashtags supported, with Persian/Arabic-aware text normalization.
 
 </td>
 <td width="50%">
 
-### 💾 پشتیبان‌گیری و خروجی
-- خروجی **JSON** (پشتیبان کامل)
-- خروجی **CSV** (برای اکسل/شیت)
-- خروجی **Markdown** (سازگار با Obsidian / Notion)
-- **ورود از JSON** با ادغام هوشمند (بدون خراب کردن داده‌های فعلی)
-- خروجی از «همه‌ی داده‌ها» یا فقط «همین نمایش/انتخاب»
+### Power-user workflow
+- **In-page save button on X**: a Material popover on every post to save, star, and file into a collection without leaving the timeline.
+- **Bulk actions** with multi-select and Shift-range selection.
+- **Grid / list / compact** views + sorting (saved date, post date, likes, author).
+- **Quick filters**: media, video, link, note, starred, and time range.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### Insights & rediscovery
+- **Stats dashboard**: totals, starred, media/notes.
+- **Posts by publish month** (last 12 months).
+- Top **authors**, **hashtags**, and **tags**.
+- **"Surprise me"** to rediscover a forgotten bookmark.
+
+</td>
+<td width="50%">
+
+### Backup & export
+- **JSON** export (full backup)
+- **CSV** export (spreadsheets)
+- **Markdown** export (Obsidian / Notion friendly)
+- **JSON import** with safe merge (no data loss)
+- Export everything or just the current view/selection.
 
 </td>
 </tr>
 </table>
 
-### 🖼️ نمایش کامل محتوا
-- نمایش **عکس‌ها** با لایت‌باکس (کلیک برای بزرگ‌نمایی).
-- نمایش **ویدیو/GIF قابل پخش** (از همان فایل mp4 که X ارائه می‌دهد).
-- نمایش **نقل‌قول (Quote)** به‌صورت کارت جدا با متن و رسانه.
-- ذخیره‌ی متن، نویسنده، آواتار، تاریخ، لینک‌ها و آمار (لایک/ریپست/ریپلای/ویو).
+### Rich content capture
+- **Photos** with a lightbox.
+- **Playable video/GIF** (uses the mp4 X serves).
+- **Quoted posts** rendered as a card (text + media).
+- Stores text, author, avatar, date, links, and stats (likes/reposts/replies/views).
 
-### 🎨 رابط کاربری
-- طراحی **Material Design 3** با تم روشن/تیره/سیستمی.
-- ۶ رنگ اصلی (Accent) قابل انتخاب.
-- رابط **فارسی (راست‌به‌چپ)** و انگلیسی.
-- تقویم **شمسی** یا میلادی برای نمایش تاریخ.
-- میانبرهای صفحه‌کلید: `/` جست‌وجو، `j/k` حرکت، `s` ستاره، `e` آرشیو، `#` حذف، `o` باز کردن، `n` یادداشت، `x` انتخاب، `r` شانسی، `?` راهنما.
+### Polished UI
+- **Material Design 3** with light/dark/system theme.
+- 6 accent colors.
+- **English & Persian (RTL)** UI.
+- Persian or Gregorian calendar display.
+- Keyboard shortcuts: `/` search, `j/k` navigate, `s` star, `e` archive, `#` delete, `o` open, `n` note, `x` select, `r` random, `?` help.
 
-## 📦 نصب سریع
+## Install
 
-### کروم / بریو / اج / اپرا (Chromium)
-1. این مخزن را دانلود کنید (یا `Code → Download ZIP`) و از حالت فشرده خارج کنید.
-2. آدرس `chrome://extensions` را باز کنید (در Brave: `brave://extensions`، در Edge: `edge://extensions`).
-3. **Developer mode** را فعال کنید.
-4. روی **Load unpacked** بزنید و پوشه‌ی پروژه را انتخاب کنید.
-5. وارد [x.com](https://x.com) شوید، روی آیکون افزونه بزنید (یا `Alt+Shift+B`) و **«همگام‌سازی با X»** را بزنید.
+### Chrome / Brave / Edge / Opera (Chromium)
+1. Download this repo (`Code → Download ZIP`) and unzip it.
+2. Open `chrome://extensions` (Brave: `brave://extensions`, Edge: `edge://extensions`).
+3. Enable **Developer mode**.
+4. Click **Load unpacked** and select the project folder.
+5. Sign in to [x.com](https://x.com), click the extension icon (or press `Alt+Shift+B`), then hit **Sync with X**.
 
-> بعد از آپدیت فایل‌ها، روی دکمه‌ی Reload کارت افزونه بزنید و صفحه‌ی x.com را رفرش کنید.
+> After updating files, click Reload on the extension card and refresh x.com.
 
-### فایرفاکس (Firefox)
-1. پوشه را دانلود کنید.
-2. فایل `manifest.firefox.json` را به نام `manifest.json` کپی/جایگزین کنید (یا از همان فایل مخصوص فایرفاکس استفاده کنید).
-3. آدرس `about:debugging#/runtime/this-firefox` را باز کنید.
-4. روی **Load Temporary Add-on** بزنید و فایل `manifest.json` را انتخاب کنید.
+### Firefox
+1. Download/unzip the folder.
+2. Use the Firefox manifest: copy/rename `manifest.firefox.json` to `manifest.json`.
+3. Open `about:debugging#/runtime/this-firefox`.
+4. Click **Load Temporary Add-on** and select `manifest.json`.
 
-> نسخه‌ی دائمی فایرفاکس نیاز به امضای Mozilla دارد (AMO). برای استفاده‌ی شخصی، حالت Temporary عالی است.
+> Permanent Firefox distribution requires Mozilla signing (AMO). Temporary loading is perfect for personal use.
 
-## 🌐 سازگاری با مرورگرها
+## Browser support
 
-| مرورگر | وضعیت | روش نصب |
+| Browser | Status | Install |
 |---|---:|---|
-| Google Chrome (111+) | ✅ پشتیبانی کامل | Load unpacked |
-| Brave | ✅ پشتیبانی کامل | Load unpacked (نیازی به خاموش کردن Shields نیست) |
-| Microsoft Edge | ✅ پشتیبانی کامل | Load unpacked |
-| Opera / Vivaldi / Arc و سایر Chromium | ✅ سازگار (MV3) | Load unpacked |
-| Firefox (121+) | ✅ سازگار | Temporary Add-on (با manifest فایرفاکس) |
+| Google Chrome (111+) | ✅ Fully supported | Load unpacked |
+| Brave | ✅ Fully supported | Load unpacked (Shields not required off) |
+| Microsoft Edge | ✅ Fully supported | Load unpacked |
+| Opera / Vivaldi / Arc / other Chromium | ✅ MV3 compatible | Load unpacked |
+| Firefox (121+) | ✅ Compatible | Temporary add-on (Firefox manifest) |
 
-> نکته: میانبرهای پیش‌فرض `Alt+Shift+B` (باز کردن مدیریت) و `Alt+Shift+S` (همگام‌سازی سریع) هستند و قابل تغییر از صفحه‌ی میانبرهای مرورگرند.
+> Default shortcuts: `Alt+Shift+B` (open manager) and `Alt+Shift+S` (quick sync). You can change them in your browser's shortcuts page.
 
-## 🧠 چطور کار می‌کند؟
+## How it works
 
-X API رایگان برای بوکمارک‌ها ارائه نمی‌دهد؛ برای همین این افزونه داده‌ها را از همان چیزی می‌خواند که خود وب‌اپ X برای شما بارگذاری می‌کند:
+X does not provide a free bookmarks API, so the extension reads what X's own web app already loads for you:
 
-1. **لایه‌ی شبکه (اصلی):** اسکریپت `net-hook.js` پاسخ‌های JSON خود X (مثل Bookmarks/Timeline) را می‌خواند تا داده‌ی ساختاریافته (متن کامل، شمارنده‌ها، لینک‌های بازشده، رسانه) استخراج شود. این روش به ظاهر بصری صفحه وابسته نیست.
-2. **لایه‌ی DOM (پشتیبان):** اگر داده‌ی شبکه در دسترس نبود، از محتوای قابل‌مشاهده‌ی صفحه‌ی `x.com/i/bookmarks` خوانده می‌شود.
-3. **ذخیره‌ی محلی:** نتیجه در `storage.local` مرورگر ذخیره می‌شود و در صفحه‌ی مدیریت (`manager.html`) نمایش داده می‌شود.
+1. **Network layer (primary):** `net-hook.js` reads X's own JSON responses (Bookmarks/Timeline) to capture structured data (full text, real counters, expanded links, media). This is independent of the page layout.
+2. **DOM layer (fallback):** if network data is missing, it reads the visible posts on `x.com/i/bookmarks`.
+3. **Local storage:** data is stored in the browser's `storage.local` and shown in the manager (`manager.html`).
 
-این افزونه فقط پاسخ‌ها را *می‌خواند*؛ هیچ درخواست جعلی به X ارسال نمی‌کند و به رمز/توکن شما دست نمی‌زند.
+The extension only *reads* responses; it never sends fake requests to X and never touches your password or tokens.
 
-## 🔒 حریم خصوصی
+## Privacy
 
-- **۱۰۰٪ محلی** — داده‌ها فقط داخل مرورگر شما می‌مانند.
-- **بدون سرور / بدون حساب / بدون آنالیتیکس / بدون ردیاب.**
-- **بدون دسترسی به رمز عبور یا توکن.**
-- دسترسی‌ها فقط برای ذخیره‌سازی و اجرا روی دامنه‌های `x.com` / `twitter.com` هستند.
-- گزارش عیب‌یابی (در صورت استفاده‌ی شما) فقط شامل اطلاعات ساختاری است و **هرگز متن پست/نام کاربری/لینک** را شامل نمی‌شود.
+- **100% local** — data stays in your browser.
+- **No server, no account, no analytics, no trackers.**
+- **No access to your password or tokens.**
+- Permissions are limited to storage/alarms and running on `x.com` / `twitter.com`.
+- The diagnostics report (only if you use it) contains structural info only and **never includes post text, usernames, or links**.
 
-## ⚠️ محدودیت‌ها (شفاف)
+## Limitations (transparent)
 
-- این افزونه غیررسمی است و به X Corp وابسته نیست.
-- X ممکن است ساختار داخلی/ظاهر صفحه را تغییر دهد؛ پروژه برای مقاومت در برابر تغییرات طراحی شده (دو لایه‌ی مستقل + راهکارهای چندگانه)، اما در صورت تغییر بزرگ ممکن است نیاز به آپدیت باشد.
-- X زمان دقیق «بوکمارک کردن» را ارائه نمی‌دهد؛ ترتیب X حفظ می‌شود و زمان همگام‌سازی به‌عنوان زمان ذخیره ثبت می‌گردد.
-- فقط **لینک** رسانه‌ها ذخیره می‌شود (نه خود فایل‌ها)؛ اگر X فایل را حذف کند، رسانه در دسترس نخواهد بود.
-- خواندن خودکار صفحه ممکن است با شرایط X مغایرت داشته باشد؛ **مسئولیت استفاده با شماست.**
+- Unofficial project, not affiliated with X Corp.
+- X may change its internal JSON or page structure; the extension is built to be resilient (two independent layers + multiple strategies), but major changes may require an update.
+- X does not expose the exact "bookmarked at" time; X order is preserved and sync time is used as the saved date.
+- Only media **links** are stored (not the files). If X removes media, it may stop loading.
+- Automated page reading may conflict with X's terms — **use at your own risk**.
 
-## 🧩 ساختار پروژه
+## Project structure
 
 ```text
 .
-├── manifest.json          # مانیفست افزونه (MV3)
-├── manifest.firefox.json  # مانیفست مخصوص فایرفاکس
-├── background.js          # سرویس‌ورکر: میانبرها، همگام‌سازی دستی/خودکار
-├── net-hook.js            # شنود پاسخ‌های شبکه در context صفحه (MAIN world)
-├── net-bridge.js          # پل انتقال داده‌ی شبکه به content script
-├── content.js             # اسکرپ/همگام‌سازی/ذخیره در x.com
-├── inline.js              # دکمه‌ی ذخیره در کالکشن داخل هر پست
-├── xdom.js                # آداپتر مقاوم DOM (چند استراتژی)
-├── manager.html/css/js    # رابط مدیریت (Material 3)
-├── lib.js                 # منطق خالص (جست‌وجو، خروجی، ادغام، تم، ...)
-├── i18n.js                # ترجمه‌های فارسی/انگلیسی
-├── icons/                 # آیکون‌های افزونه
-└── tests/                 # تست‌های واحد/شبیه‌سازی DOM
+├── manifest.json          # Extension manifest (MV3, Chromium)
+├── manifest.firefox.json  # Firefox-specific manifest
+├── background.js          # Service worker: shortcuts, manual/auto sync
+├── net-hook.js            # Reads X network JSON in page context (MAIN world)
+├── net-bridge.js          # Bridges network data to the content script
+├── content.js             # Scrape/sync/save on x.com
+├── inline.js              # In-post "save to collection" button
+├── xdom.js                # Resilient DOM adapter (multi-strategy)
+├── manager.html/css/js    # Manager UI (Material 3)
+├── lib.js                 # Pure logic (search, export, merge, theme, ...)
+├── i18n.js                # English/Persian strings
+├── icons/                 # Extension icons
+└── tests/                 # Unit/DOM-simulated tests
 ```
 
-## 🛠️ توسعه
+## Development
 
 ```bash
-# اجرای تست‌ها (Node.js >= 18)
+# run tests (Node.js >= 18)
 npm test
 
-# اجرای تست‌های مقاومت DOM (اختیاری)
+# optional DOM-resilience tests
 npm i --no-save jsdom
 npm test
 ```
 
-## 🤝 مشارکت
+## Contributing
 
-گزارش باگ و Pull Request خوش‌آمد است. اگر X ساختارش را تغییر داد، معمولاً کافی است:
-- یک نمونه‌ی ساختار جدید (از دکمه‌ی **Copy diagnostics** داخل افزونه) ارائه شود.
-- یا یک استراتژی جدید به `xdom.js` / نگاشت فیلد به `net-hook.js` اضافه شود.
+Bug reports and PRs are welcome. If X changes break capture/parsing, the fastest fix is usually:
+- provide a sample from the in-extension **Copy diagnostics** button, or
+- add a new strategy/field mapping in `xdom.js` / `net-hook.js`.
 
-## 📄 لایسنس
+## License
 
-[MIT](./LICENSE) — آزاد برای استفاده، تغییر و انتشار.
+[MIT](./LICENSE)
 
 ---
 
 <div align="center">
+
+Built for people who take their bookmarks seriously. 🔖
 
 </div>
