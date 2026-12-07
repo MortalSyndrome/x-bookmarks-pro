@@ -14,7 +14,7 @@
     return null;
   }
 
-  let cfg = { lang: "fa", hue: 215 };
+  let cfg = { lang: "en", hue: 215 };
 
   /* Network layer (net-hook.js → net-bridge.js). Primary data source; the DOM is the fallback. */
   const NET = () => window.__xbpNet || null;

@@ -61,7 +61,7 @@ const iconBtn = (n, act, title, cls = "") =>
   `<button class="icon-btn ${cls}" data-act="${act}" title="${esc(title)}" aria-label="${esc(title)}">${icon(n)}</button>`;
 
 /* ───────────────────────── State ───────────────────────── */
-const DEFAULT_CFG = { lang: "fa", theme: "system", hue: 215, cal: "persian", view: "grid", sort: "saved", autoSync: false, autoSyncHours: 12 };
+const DEFAULT_CFG = { lang: "en", theme: "system", hue: 215, cal: "gregory", view: "grid", sort: "saved", autoSync: false, autoSyncHours: 12 };
 const COLORS = ["#d93025", "#f9ab00", "#188038", "#1a73e8", "#8e24aa", "#e8710a", "#00897b", "#c2185b"];
 const HUES = [215, 262, 150, 28, 340, 188];
 const PAGE = 48;

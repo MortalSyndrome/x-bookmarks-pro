@@ -120,8 +120,8 @@
   };
 
   const dict = { fa, en };
-  let lang = "fa";
-  function setLang(l) { lang = dict[l] ? l : "fa"; }
+  let lang = "en";
+  function setLang(l) { lang = dict[l] ? l : "en"; }
   function t(key, vars) {
     let s = (dict[lang] && dict[lang][key]) || dict.en[key] || key;
     if (vars) for (const k in vars) s = s.replace(new RegExp("\\{" + k + "\\}", "g"), vars[k]);
