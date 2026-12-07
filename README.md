@@ -220,6 +220,4 @@ Bug reports and PRs are welcome. If X changes break capture/parsing, the fastest
 
 <div align="center">
 
-Built for people who take their bookmarks seriously. 🔖
-
 </div>
