@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <title>X Bookmarks Pro</title>
+  <link rel="icon" href="icons/icon32.png" />
+  <link rel="stylesheet" href="manager.css" />
+</head>
+<body>
+<div class="app" id="app">
+
+  <!-- ───────── Navigation drawer ───────── -->
+  <aside class="drawer" id="drawer" aria-label="Navigation">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="" />
+      <div><b data-i18n="app"></b><small id="syncInfo"></small></div>
+    </div>
+
+    <div class="sync-row">
+      <button class="xfab" id="syncBtn"><span data-icon="sync"></span><span data-i18n="sync"></span></button>
+      <button class="icon-btn" id="syncMenuBtn" data-i18n-title="more"><span data-icon="more"></span></button>
+    </div>
+
+    <nav id="nav">
+      <a class="nav-item" data-view="all" tabindex="0"><span data-icon="bookmarks"></span><span class="lbl" data-i18n="nav_all"></span><em class="count" id="c-all"></em></a>
+      <a class="nav-item" data-view="starred" tabindex="0"><span data-icon="star"></span><span class="lbl" data-i18n="nav_starred"></span><em class="count" id="c-starred"></em></a>
+      <a class="nav-item" data-view="archived" tabindex="0"><span data-icon="archive"></span><span class="lbl" data-i18n="nav_archived"></span><em class="count" id="c-archived"></em></a>
+      <a class="nav-item" data-view="trash" tabindex="0"><span data-icon="delete"></span><span class="lbl" data-i18n="nav_trash"></span><em class="count" id="c-trash"></em></a>
+    </nav>
+
+    <div class="nav-section"><span data-i18n="nav_collections"></span><button class="icon-btn sm" id="addCol" data-i18n-title="col_new"><span data-icon="add"></span></button></div>
+    <div id="colList"></div>
+
+    <div class="nav-section"><span data-i18n="nav_tags"></span></div>
+    <div id="tagList" class="taglist"></div>
+
+    <div class="nav-spacer"></div>
+    <a class="nav-item" data-view="stats" tabindex="0"><span data-icon="chart"></span><span class="lbl" data-i18n="nav_stats"></span></a>
+    <a class="nav-item" data-view="settings" tabindex="0"><span data-icon="settings"></span><span class="lbl" data-i18n="nav_settings"></span></a>
+  </aside>
+
+  <!-- ───────── Main ───────── -->
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn"><span data-icon="menu"></span></button>
+      <div class="search-wrap">
+        <label class="search">
+          <span data-icon="search"></span>
+          <input id="q" type="search" autocomplete="off" spellcheck="false" data-i18n-ph="search_ph" />
+          <button class="icon-btn sm" id="qClear" hidden><span data-icon="close"></span></button>
+        </label>
+        <div class="hint" id="hint" data-i18n="search_hint"></div>
+      </div>
+      <button class="icon-btn" id="viewBtn" data-i18n-title="view_grid"></button>
+      <button class="icon-btn" id="sortBtn" data-i18n-title="sort_title"><span data-icon="sort"></span></button>
+      <button class="icon-btn" id="randBtn" data-i18n-title="random"><span data-icon="shuffle"></span></button>
+      <button class="icon-btn" id="moreBtn" data-i18n-title="more"><span data-icon="more"></span></button>
+    </header>
+
+    <div class="chips" id="chips"></div>
+    <section id="content" class="content"></section>
+  </main>
+</div>
+<div class="drawer-scrim" id="drawerScrim"></div>
+
+<div class="bulk" id="bulk" role="toolbar"></div>
+
+<div class="snack" id="snack" role="status"><span id="snackText"></span><button id="snackAct"></button></div>
+
+<dialog id="dlg"></dialog>
+<dialog id="lightbox" class="lightbox">
+  <button class="icon-btn lb-close" id="lbClose"><span data-icon="close"></span></button>
+  <button class="icon-btn lb-nav lb-prev" id="lbPrev"><span data-icon="prev"></span></button>
+  <img id="lbImg" alt="" referrerpolicy="no-referrer" />
+  <button class="icon-btn lb-nav lb-next" id="lbNext"><span data-icon="next"></span></button>
+</dialog>
+<input type="file" id="file" accept=".json,application/json" hidden />
+
+<script src="lib.js"></script>
+<script src="i18n.js"></script>
+<script src="manager.js"></script>
+</body>
+</html>

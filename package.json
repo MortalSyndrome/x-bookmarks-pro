@@ -1,0 +1,10 @@
+{
+  "name": "x-bookmarks-pro",
+  "version": "1.3.1",
+  "private": true,
+  "description": "Premium bookmark manager for X \u2013 Chrome/Brave extension (Manifest V3)",
+  "scripts": {
+    "test": "node tests/lib.test.js && node tests/net.test.js && node tests/i18n.test.js && node tests/background.test.js && node tests/content.test.js && node tests/manager.test.js && node tests/layout.test.js && node tests/xdom.test.js"
+  },
+  "license": "MIT"
+}
